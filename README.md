@@ -1,1 +1,1 @@
-Building an Intrusion Detection system
+Building an Intrusion Detection system using OpenCV and Classical Computer Vision. 
